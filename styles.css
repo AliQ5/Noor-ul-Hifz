@@ -1,6 +1,6 @@
 /* ============================================================
-   Noor-ul-Hifz V4.2.2 (Basa'ir Series) — Modern Dark Obsidian & Teal Theme
-   Matching the official V4.2.2 React 19 + WebView2 desktop application.
+   Noor-ul-Hifz V4.3 (Basa'ir Final Series) — Modern Dark Obsidian & Teal Theme
+   Matching the official V4.3 React 19 + WebView2 desktop application.
    ============================================================ */
 :root {
   --bg: #060913;
@@ -2383,6 +2383,7 @@ a:focus-visible .roll>span {
 
 .theme-toggle-row {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 10px;
   margin-top: 8px;
@@ -2423,7 +2424,13 @@ a:focus-visible .roll>span {
   }
 }
 
-/* ---------- New in V4.2.2: Badges & Milestone Grids ---------- */
+/* ---------- Badges, Test & Milestone Grids ---------- */
+.badge-test {
+  background: rgba(245, 158, 11, .18);
+  color: #fbbf24;
+  border: 1px solid rgba(245, 158, 11, .45);
+}
+
 .badge-beta {
   background: rgba(124, 58, 237, .2);
   color: #c4b5fd;
@@ -2504,6 +2511,15 @@ a:focus-visible .roll>span {
   box-shadow: 0 25px 50px -20px rgba(59, 130, 246, .25);
 }
 
+.release-beta.release-test {
+  border-color: rgba(245, 158, 11, .35);
+}
+
+.release-beta.release-test:hover {
+  border-color: rgba(245, 158, 11, .65);
+  box-shadow: 0 25px 50px -20px rgba(245, 158, 11, .22);
+}
+
 /* ---------- Version Evolution Comparison Table ---------- */
 .version-table-section {
   margin-top: 64px;
@@ -2581,6 +2597,12 @@ a:focus-visible .roll>span {
 .version-pill.final {
   background: var(--gold);
   color: #ffffff;
+}
+
+.version-pill.test {
+  background: rgba(245, 158, 11, .2);
+  color: #fcd34d;
+  border: 1px solid rgba(245, 158, 11, .45);
 }
 
 .version-pill.beta {

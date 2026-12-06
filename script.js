@@ -1,5 +1,8 @@
 /* Noor-ul-Hifz GitHub repository & release links */
 const GITHUB_REPO_URL = "https://github.com/AliQ5/Noor-ul-Hifz_App";
+const V4_3_DOWNLOAD_URL = "https://github.com/AliQ5/Noor-ul-Hifz_App/releases/download/Version_4.3/Noor-ul-Hifz-Setup-4.3.zip";
+const V4_2_4_DOWNLOAD_URL = "https://github.com/AliQ5/Noor-ul-Hifz_App/releases/download/Version_4.2.4/Noor-ul-Hifz-Setup-4.2.4.zip";
+const V4_2_3_DOWNLOAD_URL = "https://github.com/AliQ5/Noor-ul-Hifz_App/releases/download/Version_4.2.3/Noor-ul-Hifz-Setup-4.2.3.zip";
 const V4_2_2_DOWNLOAD_URL = "https://github.com/AliQ5/Noor-ul-Hifz_App/releases/download/Version_4.2.2/Noor-ul-Hifz-Setup-4.2.2.zip";
 const V4_2_1_DOWNLOAD_URL = "https://github.com/AliQ5/Noor-ul-Hifz_App/releases/download/Version_4.2.1/Noor-ul-Hifz-Setup-4.2.1.zip";
 const V4_2_DOWNLOAD_URL = "https://github.com/AliQ5/Noor-ul-Hifz_App/releases/download/Version_4.2/Noor-ul-Hifz-Setup-4.2.zip";
@@ -9,7 +12,7 @@ const V3_DOWNLOAD_URL = "https://github.com/AliQ5/Noor-ul-Hifz_App/releases/down
 const V2_DOWNLOAD_URL = "https://github.com/AliQ5/Noor-ul-Hifz_App/releases/download/Version_2/Noor-ul-Hifz-Setup-2.0.zip";
 const V1_DOWNLOAD_URL = "https://github.com/AliQ5/Noor-ul-Hifz_App/releases/download/Version_1/Noor-ul-Hifz_V1.zip";
 
-const DOWNLOAD_URL = V4_2_2_DOWNLOAD_URL;
+const DOWNLOAD_URL = V4_3_DOWNLOAD_URL;
 
 document.querySelectorAll('[data-download]').forEach(a => {
   a.href = DOWNLOAD_URL;
