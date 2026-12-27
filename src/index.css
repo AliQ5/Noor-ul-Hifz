@@ -1,0 +1,172 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+    --font-serif: "Instrument Serif", Georgia, serif;
+    --font-ar: "Amiri", Georgia, serif;
+    --font-ur: "Noto Nastaliq Urdu", "Amiri", serif;
+    --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+    --ease-io: cubic-bezier(0.7, 0, 0.2, 1);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-display);
+  }
+
+  body {
+    margin: 0;
+    background-color: #faf8f3;
+    color: #141b29;
+    -webkit-font-smoothing: antialiased;
+    transition: background-color 0.35s var(--ease), color 0.35s var(--ease);
+    overflow-x: hidden;
+  }
+
+  .dark body {
+    background-color: #060913;
+    color: #f8fafc;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-serif-accent {
+  font-family: var(--font-serif);
+}
+
+.font-arabic {
+  font-family: var(--font-ar);
+}
+
+.font-urdu {
+  font-family: var(--font-ur);
+}
+
+/* Subtle film grain overlay (original Noor-ul-Hifz craft) */
+.grain {
+  position: fixed;
+  inset: -50%;
+  z-index: 60;
+  pointer-events: none;
+  opacity: 0.032;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.dark .grain {
+  opacity: 0.045;
+}
+
+/* Rolling text hover swap */
+.roll {
+  display: inline-flex;
+  overflow: hidden;
+  height: 1.25em;
+  line-height: 1.25em;
+  vertical-align: top;
+}
+
+.roll > span {
+  display: inline-block;
+  transition: transform 0.45s var(--ease-io);
+  text-shadow: 0 1.25em 0 currentColor;
+}
+
+.roll:hover > span,
+a:hover > .roll > span,
+a:focus-visible .roll > span {
+  transform: translateY(-1.25em);
+}
+
+/* Gentle floating sticker animation */
+@keyframes bob {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(-10deg);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0) rotate(-8deg);
+  }
+}
+
+@keyframes bob-plain {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0);
+  }
+}
+
+.animate-bob-tilt {
+  animation: bob 6s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-bob {
+  animation: bob-plain 7s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* Marquee animation */
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 34s linear infinite;
+  will-change: transform;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* GPU-accelerated scroll reveal */
+.reveal-item {
+  opacity: 0;
+  transform: translate3d(0, 26px, 0);
+  transition: opacity 0.75s var(--ease), transform 0.75s var(--ease);
+  will-change: opacity, transform;
+}
+
+.reveal-item.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Outlined monumental footer wordmark */
+.footer-wordmark-outline {
+  color: transparent;
+  -webkit-text-stroke: 1.5px rgba(20, 27, 41, 0.22);
+}
+
+.dark .footer-wordmark-outline {
+  -webkit-text-stroke: 1.5px rgba(45, 212, 191, 0.35);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .animate-bob,
+  .animate-bob-tilt {
+    animation: none;
+  }
+  .reveal-item {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
