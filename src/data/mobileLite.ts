@@ -91,8 +91,13 @@ export const MOBILE_LITE_FEATURES: MobileFeature[] = [
 export const COMPARISON_ROWS = [
   {
     aspect: 'Primary Device & Purpose',
-    desktop: 'Windows 10/11 PC — Comprehensive Academy Administration & Analytics',
+    desktop: 'Windows 10/11 PC (V5.0.0) — Full Academy Administration, Analytics & WhatsApp Dispatch',
     mobile: 'Android & iOS — Pocket Daily Attendance & On-the-Go Reporting',
+  },
+  {
+    aspect: 'WhatsApp Parent Messaging',
+    desktop: 'Built-in Headless Baileys QR Engine + Category Message Templates + Save & Send Queue',
+    mobile: 'Instant Branded PDF Share to WhatsApp / Email',
   },
   {
     aspect: 'Core Tracking Scope',
@@ -100,8 +105,8 @@ export const COMPARISON_ROWS = [
     mobile: 'Fast 3-State Attendance (Present default, 1-Tap Late & Absent)',
   },
   {
-    aspect: 'Student Import',
-    desktop: 'Bulk .xlsx/.xlsm Roster Mapper (ID, Name, Batch, Age) + Drag-and-Drop Order',
+    aspect: 'Student & Contact Import',
+    desktop: 'Bulk .xlsx/.xlsm Roster Mapper + CSV/Excel Parent Contacts Importer (Father Name & Phone)',
     mobile: 'Smart Excel/CSV Importer (ID, Name, Batch/Class/Timings) + Sample Generator',
   },
   {

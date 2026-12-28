@@ -15,11 +15,11 @@ export function DownloadAndSupport() {
         <div className="relative mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
           <div className="relative z-10 max-w-4xl">
             <span className="block text-xs font-semibold uppercase tracking-[0.14em] text-stone-600 sm:text-sm dark:text-teal-300">
-              Official Releases · Desktop V4.3 &amp; Mobile Lite v1.0.0
+              Official Releases · Desktop V5.0.0 &amp; Mobile Lite v1.0.0
             </span>
 
             <a
-              href={LINKS.desktopV43Zip}
+              href={LINKS.desktopV50Zip}
               target="_blank"
               rel="noopener noreferrer"
               className="group mt-3 block"
@@ -43,12 +43,12 @@ export function DownloadAndSupport() {
               </a>
 
               <a
-                href={LINKS.desktopV43Zip}
+                href={LINKS.desktopV50Zip}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2.5 rounded-full bg-stone-900 px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-stone-800 dark:bg-white dark:text-slate-950 dark:hover:bg-slate-200"
               >
-                <span>Noor-ul-Hifz-Setup-4.3.zip · Windows 10 / 11</span>
+                <span>Noor-ul-Hifz-Setup-5.0.0.zip · Windows 10 / 11</span>
                 <ArrowDown className="h-4 w-4" />
               </a>
             </div>

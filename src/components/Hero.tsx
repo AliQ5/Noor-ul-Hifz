@@ -15,15 +15,15 @@ export function Hero() {
 
           <div className="flex flex-wrap items-center gap-2 text-xs text-stone-500 sm:text-sm dark:text-slate-400">
             <span className="rounded-full bg-teal-700 px-2.5 py-0.5 text-[11px] font-bold text-white dark:bg-teal-500 dark:text-slate-950">
-              v4.3 Final
+              v5.0.0 Obsidian Studio
             </span>
-            <span>Windows · Offline SQLite ·</span>
+            <span>Windows · WhatsApp Dispatch ·</span>
             <a
               href="#mobile-lite"
               className="inline-flex items-center gap-1 rounded-full border border-teal-600/35 bg-teal-500/10 px-2.5 py-0.5 text-xs font-semibold text-teal-800 transition hover:bg-teal-500/20 dark:border-teal-400/30 dark:text-teal-300"
             >
               <Smartphone className="h-3 w-3" />
-              New: Mobile Lite v1.0.0
+              Mobile Lite v1.0.0
             </a>
           </div>
         </div>
@@ -52,9 +52,9 @@ export function Hero() {
         <div className="mt-10 grid items-end gap-8 border-t border-stone-200/90 pt-7 lg:grid-cols-[minmax(0,1fr)_auto] dark:border-white/10">
           <Reveal>
             <p className="max-w-xl text-base leading-relaxed text-stone-600 sm:text-lg dark:text-slate-300">
-              Noor-ul-Hifz turns daily teacher sheets into a calm, organised offline record of attendance, late arrivals, Sabaq, Sabaqi and Manzil. Now available in{' '}
+              Noor-ul-Hifz turns daily teacher sheets into a calm, organised offline record of attendance, late arrivals, Sabaq, Sabaqi and Manzil—and now dispatches parent WhatsApp messages automatically. Available in{' '}
               <strong className="font-semibold text-stone-900 dark:text-white">
-                Desktop V4.3 Final (Basa&apos;ir Series)
+                Desktop V5.0.0 (Obsidian Studio)
               </strong>{' '}
               for Windows and{' '}
               <strong className="font-semibold text-teal-700 dark:text-teal-300">
@@ -77,12 +77,12 @@ export function Hero() {
               </a>
 
               <a
-                href={LINKS.desktopV43Zip}
+                href={LINKS.desktopV50Zip}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group inline-flex items-center gap-2 rounded-full border border-stone-300 bg-white px-5 py-3.5 text-sm font-semibold text-stone-900 transition hover:border-stone-400 dark:border-white/20 dark:bg-white/5 dark:text-white dark:hover:bg-white/10"
               >
-                <span>Desktop V4.3 (Windows)</span>
+                <span>Desktop V5.0.0 (Windows)</span>
                 <ArrowDown className="h-4 w-4 transition-transform group-hover:translate-y-0.5" />
               </a>
 
@@ -104,7 +104,7 @@ export function Hero() {
             className="animate-bob-tilt absolute -top-10 left-2 z-10 hidden h-28 w-28 place-items-center rounded-full bg-teal-600 text-center text-sm font-bold leading-tight text-white shadow-xl sm:grid lg:-left-6"
           >
             <span>
-              V4.3
+              V5.0.0
               <br />
               + Lite v1.0
             </span>
@@ -133,17 +133,17 @@ export function Hero() {
                 >
                   ن
                 </span>
-                <span>Noor-ul-Hifz V4.3 — Qur&apos;an Memorization Tracking System</span>
+                <span>Noor-ul-Hifz V5.0.0 — Obsidian Studio &amp; WhatsApp Dispatch</span>
               </div>
               <div className="inline-flex items-center gap-2 rounded-full bg-emerald-500/10 px-3 py-1 text-[11px] font-semibold text-emerald-300">
                 <span className="h-2 w-2 rounded-full bg-emerald-400" />
-                Offline SQLite Active · 96 KB
+                Offline Storage · 148 KB
               </div>
             </div>
 
             <img
-              src="/assets/screenshots/v43-dashboard.png"
-              alt="Noor-ul-Hifz V4.3 Dashboard Interface"
+              src="/assets/screenshots/v50-dashboard.jpg"
+              alt="Noor-ul-Hifz V5.0.0 Obsidian Studio Dashboard Interface"
               className="w-full object-cover"
               loading="eager"
             />

@@ -81,7 +81,7 @@ export default function ReleasesSection() {
               </em>
             </h2>
             <p className="mt-5 text-base leading-relaxed text-stone-600 sm:text-lg dark:text-slate-300">
-              Download <strong>Noor-Ul-Hifz Lite v1.0.0</strong> for Android &amp; iOS, or <strong>Desktop V4.3 (Basa&apos;ir Final)</strong> for Windows. Intermediate test builds (V4.2.4, V4.2.3), milestone betas, and legacy archives are provided below.
+              Download <strong>Noor-Ul-Hifz Lite v1.0.0</strong> for Android &amp; iOS, or <strong>Desktop V5.0.0 (Obsidian Studio + WhatsApp Dispatch)</strong> for Windows. Previous production builds (V4.3, V4.2.2), test builds (V4.2.4, V4.2.3), and legacy archives are provided below.
             </p>
           </div>
         </Reveal>
@@ -143,13 +143,13 @@ export default function ReleasesSection() {
             </article>
           </Reveal>
 
-          {/* Desktop V4.3 */}
+          {/* Desktop V5.0.0 */}
           <Reveal delayMs={70} className="lg:col-span-7">
             <article className="flex h-full flex-col justify-between rounded-3xl border border-stone-200/90 bg-white p-7 shadow-sm dark:border-white/15 dark:bg-[#0d1527]">
               <div>
                 <div className="flex flex-wrap items-center gap-2">
                   <span className="rounded-full bg-stone-900 px-3 py-1 text-xs font-bold text-white dark:bg-white dark:text-slate-950">
-                    Version 4.3
+                    Version 5.0.0
                   </span>
                   <span className="rounded-full bg-teal-500/12 px-3 py-1 text-xs font-semibold text-teal-800 dark:bg-teal-400/15 dark:text-teal-300">
                     ★ Official Production Product
@@ -160,29 +160,29 @@ export default function ReleasesSection() {
                 </div>
 
                 <h3 className="mt-4 font-display text-2xl font-bold tracking-tight text-stone-950 dark:text-white">
-                  Noor-ul-Hifz V4.3 — Basa&apos;ir Final (Official Product)
+                  Noor-ul-Hifz V5.0.0 — Obsidian Studio + WhatsApp Dispatch
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-stone-600 dark:text-slate-300">
-                  Complete final production release of Noor-ul-Hifz. Combines custom date-range batch &amp; analytics filtration with direct Excel copy-paste, a searchable interactive User Guide Book in Settings, and full Multi-Language support (English, Arabic RTL, Urdu RTL, Simplified Chinese).
+                  Major V5.0.0 production release introducing automated parent WhatsApp reporting via headless QR pairing (bundled Node.js runtime), customizable category Message Templates with live variables, CSV/Excel Parent Contacts importer, Save Only vs. Save &amp; Send workflow, monochrome obsidian bento UI, and an instant splash loader.
                 </p>
 
                 <div className="mt-5 grid gap-3 sm:grid-cols-2">
                   {[
                     {
-                      title: 'Batch Filtration & Direct Excel Copy-Paste',
-                      desc: 'Filter rosters & analytics by custom ranges and copy tables or values in 1 click.',
+                      title: 'Headless WhatsApp QR Engine',
+                      desc: 'Link WhatsApp via QR code with persistent local sessions, anti-spam delay, and delivery logs.',
                     },
                     {
-                      title: 'Interactive User Guide Book in Settings',
-                      desc: 'Searchable step-by-step handbook built directly inside Settings.',
+                      title: 'Message Templates & Variables',
+                      desc: 'Customize templates per category with {{student_name}}, {{father_name}}, {{batch}}, and {{date}}.',
                     },
                     {
-                      title: 'Dynamic Excel Charts & Branded PDFs',
-                      desc: 'Native OpenPyXL Bar/Pie charts with =SUM(...) formulas and ReportLab PDFs.',
+                      title: 'Parent Contacts CSV / Excel Import',
+                      desc: 'Download .xlsx/.csv templates and save parent phone numbers locally with country-code normalization.',
                     },
                     {
-                      title: 'Category Collection & 1-Click ID Copy',
-                      desc: 'Gather flagged students and copy comma-separated IDs (102, 105, 108) instantly.',
+                      title: 'Obsidian UI & SQLite WAL Pool',
+                      desc: 'Frameless splash loader, collapsible sidebar, plus all V4.3 charts, PDFs, Guide Book & 4 languages.',
                     },
                   ].map((feat) => (
                     <div
@@ -200,18 +200,27 @@ export default function ReleasesSection() {
                 </div>
               </div>
 
-              <div className="mt-6 flex flex-col gap-3 border-t border-stone-200 pt-5 sm:flex-row sm:items-center sm:justify-between dark:border-white/10">
+              <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-stone-200 pt-5 dark:border-white/10">
                 <a
-                  href={LINKS.desktopV43Zip}
+                  href={LINKS.desktopV50Exe}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 rounded-full bg-stone-900 px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-teal-700 dark:bg-teal-600 dark:hover:bg-teal-500"
+                  className="inline-flex items-center justify-center gap-2 rounded-full bg-stone-900 px-5 py-3 text-sm font-semibold text-white transition hover:bg-teal-700 dark:bg-teal-600 dark:hover:bg-teal-500"
                 >
-                  <span>Download V4.3 (ZIP)</span>
+                  <span>Download V5.0.0 Installer (.exe)</span>
+                  <ArrowDown className="h-4 w-4" />
+                </a>
+                <a
+                  href={LINKS.desktopV50Zip}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 rounded-full border border-stone-300 bg-white px-5 py-3 text-sm font-semibold text-stone-900 transition hover:border-teal-600 dark:border-white/15 dark:bg-white/5 dark:text-white"
+                >
+                  <span>Portable (.zip)</span>
                   <ArrowDown className="h-4 w-4" />
                 </a>
                 <span className="font-mono text-xs text-stone-500 dark:text-slate-400">
-                  Noor-ul-Hifz-Setup-4.3.zip · Official Windows Package
+                  Includes bundled WhatsApp Engine
                 </span>
               </div>
             </article>
@@ -246,7 +255,7 @@ export default function ReleasesSection() {
             <span>
               {showLegacy
                 ? 'Hide Previous Builds & Version Evolution Table'
-                : 'Show All Previous Builds (V4.2.2 – V1.0) & Evolution Table'}
+                : 'Show All Previous Builds (V4.3 – V1.0) & Evolution Table'}
             </span>
           </button>
 
@@ -254,7 +263,7 @@ export default function ReleasesSection() {
             <div className="mt-8 space-y-12">
               <div>
                 <h3 className="font-display text-xl font-bold text-stone-950 dark:text-white">
-                  Previous Production, Milestone &amp; Beta Releases (V4.2.2 – V4.0.0)
+                  Previous Production, Milestone &amp; Beta Releases (V4.3 – V4.0.0)
                 </h3>
                 <div className="mt-5 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
                   {PREVIOUS_RELEASES.map((item) => (
@@ -276,7 +285,7 @@ export default function ReleasesSection() {
 
               <div>
                 <h3 className="font-display text-xl font-bold text-stone-950 dark:text-white">
-                  Version Evolution &amp; Comparison (V2.0 to V4.3)
+                  Version Evolution &amp; Comparison (V2.0 to V5.0.0)
                 </h3>
                 <div className="mt-4 overflow-hidden rounded-3xl border border-stone-200/90 bg-white dark:border-white/10 dark:bg-[#0b1120]">
                   <div className="overflow-x-auto">

@@ -14,14 +14,14 @@ export function ComparisonSection() {
               Two devices · One workflow
             </span>
             <h2 className="font-display text-[clamp(36px,5.2vw,76px)] font-bold leading-[0.95] tracking-[-0.045em] text-stone-950 dark:text-white">
-              Desktop V4.3{' '}
+              Desktop V5.0.0{' '}
               <em className="font-serif-accent font-normal italic text-teal-700 dark:text-teal-400">
                 and
               </em>{' '}
               Mobile Lite.
             </h2>
             <p className="mt-5 text-base leading-relaxed text-stone-600 sm:text-lg dark:text-slate-300">
-              Teachers use <strong>Noor-Ul-Hifz Lite</strong> during class for quick 1-tap attendance and WhatsApp PDFs, while coordinators use <strong>Desktop V4.3</strong> at the office desk for full 6-category Sabaq, Sabqi, Manzil analytics and Excel workbooks.
+              Teachers use <strong>Noor-Ul-Hifz Lite</strong> during class for quick 1-tap attendance and WhatsApp PDFs, while coordinators use <strong>Desktop V5.0.0</strong> at the office desk for full 6-category Sabaq, Sabqi, Manzil analytics, Excel workbooks, and automated WhatsApp parent dispatch.
             </p>
           </div>
         </Reveal>
@@ -33,25 +33,25 @@ export function ComparisonSection() {
                 <div className="flex items-center justify-between gap-2 text-xs font-semibold">
                   <span className="inline-flex items-center gap-2 rounded-full bg-stone-100 px-3 py-1 text-stone-800 dark:bg-white/10 dark:text-slate-200">
                     <Laptop className="h-3.5 w-3.5 text-teal-700 dark:text-teal-300" />
-                    Desktop V4.3 Final
+                    Desktop V5.0.0 · Obsidian Studio
                   </span>
                   <span className="text-stone-500 dark:text-slate-400">Windows 10 / 11</span>
                 </div>
                 <h3 className="mt-5 font-display text-2xl font-bold tracking-tight text-stone-950 dark:text-white">
-                  Full Hifz Administration &amp; Analytics
+                  Full Hifz Administration &amp; WhatsApp Dispatch
                 </h3>
                 <p className="mt-2.5 text-sm leading-relaxed text-stone-600 dark:text-slate-300">
-                  Tracks all 6 categories (Absent, Late, Sabaq, Sabaqi, Manzil, Leave), batch leaderboards, custom drag-and-drop sequence ordering, OpenPyXL charts, and ReportLab PDF transcripts.
+                  Tracks all 6 categories (Absent, Late, Sabaq, Sabaqi, Manzil, Leave), batch leaderboards, OpenPyXL charts, ReportLab PDFs, and automated headless WhatsApp parent messaging with templates.
                 </p>
               </div>
               <div className="mt-6">
                 <a
-                  href={LINKS.desktopV43Zip}
+                  href={LINKS.desktopV50Zip}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 rounded-full border border-stone-300 bg-stone-50 px-5 py-2.5 text-xs font-semibold text-stone-900 transition hover:border-teal-600 dark:border-white/15 dark:bg-white/5 dark:text-white"
                 >
-                  Download Desktop V4.3 (ZIP)
+                  Download Desktop V5.0.0 (ZIP)
                 </a>
               </div>
             </div>
@@ -98,7 +98,7 @@ export function ComparisonSection() {
                       Capability
                     </th>
                     <th className="px-6 py-4 text-xs font-bold uppercase tracking-wider text-stone-900 dark:text-white">
-                      Desktop V4.3 (Windows)
+                      Desktop V5.0.0 (Windows)
                     </th>
                     <th className="px-6 py-4 text-xs font-bold uppercase tracking-wider text-teal-800 dark:text-teal-300">
                       Noor-Ul-Hifz Lite v1.0.0 (Mobile)

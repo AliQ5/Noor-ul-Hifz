@@ -24,14 +24,14 @@ export function DesktopVisualTour() {
               Visual Tour · Real App Interface
             </span>
             <h2 className="font-display text-[clamp(36px,5.4vw,80px)] font-bold leading-[0.95] tracking-[-0.045em] text-stone-950 dark:text-white">
-              Inside Noor-ul-Hifz V4.3.
+              Inside Noor-ul-Hifz V5.0.0.
               <br />
               <em className="font-serif-accent font-normal italic text-teal-700 dark:text-teal-400">
                 Real screens. Real workflow.
               </em>
             </h2>
             <p className="mt-5 text-base leading-relaxed text-stone-600 sm:text-lg dark:text-slate-300">
-              Explore live screenshots from the official Version 4.3 desktop software — featuring batch date-range filters &amp; Excel Copy Matrix, dynamic Excel &amp; PDF exports, multi-student category collection, bulk student import, built-in Guide Book, and Multi-Language RTL/LTR themes.
+              Explore live screenshots from the official Version 5.0.0 Obsidian Studio desktop software — featuring the new monochrome bento dashboard, Parent Contacts CSV/Excel importer, Save &amp; Send WhatsApp workflow, batch date-range filters, dynamic Excel &amp; PDF exports, and Multi-Language RTL/LTR themes.
             </p>
           </div>
         </Reveal>

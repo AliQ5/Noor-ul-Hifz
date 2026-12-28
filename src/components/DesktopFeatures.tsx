@@ -1,63 +1,63 @@
-import { BookOpen, Database, FileSpreadsheet, Globe, Layers, Users } from 'lucide-react';
+import { BookOpen, Contact, Database, FileSpreadsheet, MessageSquare, QrCode } from 'lucide-react';
 import { Reveal } from './Reveal';
 
 const DESKTOP_FEATURES = [
   {
     num: '01',
-    icon: Globe,
-    title: 'Modern React 19 SPA & Multi-Language i18n',
+    icon: QrCode,
+    title: 'Headless WhatsApp QR Engine & Auto Dispatch',
     description:
-      'Powered by React 19, Vite, and Tailwind CSS v4 inside Microsoft Edge WebView2. Switch live between English, العربية Arabic (RTL), اردو Urdu (RTL), and 简体中文 Chinese Simplified from the header or Settings—persisted cleanly in SQLite.',
-    note: 'New in V4.3 Final',
+      'Link your WhatsApp account in-app via QR code (@whiskeysockets/baileys) with persistent local sessions and a bundled Node.js runtime. Configure anti-spam delays, send test messages, and dispatch parent updates automatically with live delivery logs.',
+    note: 'New in V5.0.0',
     span: 'lg:col-span-2',
     variant: 'featured',
   },
   {
     num: '02',
-    icon: Users,
-    title: 'Batch Filters, Custom Order & Excel Matrix',
+    icon: MessageSquare,
+    title: 'Category Message Templates & Live Variables',
     description:
-      'Filter Class Rosters & Comparative Analytics by All-Time, Today, Yesterday, Specific Date, Custom Range (From–To), Week, Month, or Year. Drag-and-drop custom student order and 1-click copy values, tables, or full Excel matrices.',
-    note: 'Upgraded in V4.2.4 – V4.3',
+      'Create, edit, duplicate, and assign default templates per category (Absent, Takheer, Sabaq, Sabaqi, Manzil, or custom) using live variables like {{student_name}}, {{father_name}}, {{batch}}, {{category}}, and {{date}}.',
+    note: 'New in V5.0.0',
     span: '',
     variant: 'standard',
   },
   {
     num: '03',
-    icon: FileSpreadsheet,
-    title: 'Dynamic Excel Charts & Branded PDF Reports',
+    icon: Contact,
+    title: 'Parent Contacts CSV / Excel Importer & Save & Send',
     description:
-      'Generate spreadsheets with native OpenPyXL Bar & Pie charts, live =SUM(...) formulas, and executive KPI cards—or export high-resolution ReportLab PDFs with your uploaded institute logo, Arabic subtitle, and verification signature blocks.',
-    note: 'V4.2.3 Engine · V4.3 Final',
+      'Download .xlsx or .csv templates (ID, Name, Fathers name, Contact no) and save parent numbers locally in SQLite with automatic country-code normalization. Choose Save Only or Save & Send Message right from Daily Entry.',
+    note: 'New in V5.0.0',
     span: '',
     variant: 'standard',
   },
   {
     num: '04',
-    icon: Layers,
-    title: 'Multi-Student Category Collection & ID Copy',
+    icon: FileSpreadsheet,
+    title: 'Batch Filters, Excel Copy Matrix & Native Charts',
     description:
-      'Gather all students flagged for Absent, Takheer, Sabaq, Sabaqi, or Manzil across any date or range. Copy comma-separated IDs (e.g. 102, 105, 108) in 1 click for SMS/WhatsApp, or export category rosters to Excel and PDF.',
-    note: 'Category Collector',
+      'Filter Class Rosters & Comparative Analytics by custom date ranges, drag-and-drop custom student sequences, copy tab-separated Excel matrices in 1 click, or export OpenPyXL Bar/Pie charts and branded ReportLab PDFs.',
+    note: 'Upgraded in V4.3 – V5.0.0',
     span: '',
     variant: 'standard',
   },
   {
     num: '05',
     icon: BookOpen,
-    title: 'Interactive Guide Book, Themes & Branding',
+    title: 'Obsidian Monochrome UI, 4 Languages & Guide Book',
     description:
-      'Searchable step-by-step User Guide Book built directly into Settings, alongside Dark/Light mode switching, 8 curated Islamic accent palettes + custom hex dropper, and custom institute title & logo branding.',
-    note: 'New Guide Book in V4.3',
+      'Frameless native splash loader, collapsible Iconsax sidebar, 4 full UI languages (English, Arabic RTL, Urdu RTL, Simplified Chinese), 8 Islamic accent palettes, Light/Dark mode, and a searchable in-app Guide Book.',
+    note: 'Obsidian Studio V5.0.0',
     span: '',
     variant: 'standard',
   },
   {
     num: '06',
     icon: Database,
-    title: '100% Offline SQLite & Bulk Roster Column Mapping',
+    title: '100% Offline SQLite WAL Pool & Bulk Roster Mapping',
     description:
-      'Stores records securely on your machine at %LOCALAPPDATA%\\Noor-ul-Hifz\\student_logs.db. Import entire student rosters from any .xlsx / .xlsm file with interactive column mapping (ID, Name, Batch, Age), live preview, and instant local backups.',
+      'Stores records securely on your machine at %LOCALAPPDATA%\\Noor-ul-Hifz\\student_logs.db with SQLite WAL connection pooling, TTL caching, and gzip-compressed local API serving. Import entire .xlsx/.xlsm rosters with interactive column mapping.',
     note: '100% Private · Zero Cloud Lock-in · No Subscription',
     span: 'lg:col-span-3',
     variant: 'wide',
@@ -72,7 +72,7 @@ export function DesktopFeatures() {
           <div className="max-w-3xl">
             <span className="mb-5 inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.14em] text-stone-500 dark:text-slate-400">
               <span className="h-[1.5px] w-7 bg-current" />
-              Everything you need · Desktop V4.3
+              Everything you need · Desktop V5.0.0
             </span>
             <h2 className="font-display text-[clamp(38px,5.6vw,84px)] font-bold leading-[0.95] tracking-[-0.045em] text-stone-950 dark:text-white">
               Simple on the surface.

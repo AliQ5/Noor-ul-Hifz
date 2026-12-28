@@ -115,13 +115,13 @@ export function Navbar({ theme, onToggleTheme }: NavbarProps) {
           </a>
 
           <a
-            href={LINKS.desktopV43Zip}
+            href={LINKS.desktopV50Zip}
             target="_blank"
             rel="noopener noreferrer"
             className="group hidden items-center gap-1.5 rounded-full bg-teal-700 px-4 py-2 text-xs font-semibold text-white shadow-sm transition hover:bg-teal-600 sm:inline-flex dark:bg-teal-600 dark:hover:bg-teal-500"
           >
             <span className="roll">
-              <span>Download V4.3</span>
+              <span>Download V5.0</span>
             </span>
             <ArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
           </a>
@@ -171,14 +171,14 @@ export function Navbar({ theme, onToggleTheme }: NavbarProps) {
               Download Noor-Ul-Hifz Lite v1.0.0 (APK)
             </a>
             <a
-              href={LINKS.desktopV43Zip}
+              href={LINKS.desktopV50Zip}
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setMobileOpen(false)}
               className="flex items-center justify-center gap-2 rounded-full border border-stone-300 bg-white px-5 py-3.5 text-sm font-bold text-stone-900 dark:border-white/15 dark:bg-white/5 dark:text-white"
             >
               <ArrowDown className="h-4 w-4" />
-              Download Desktop V4.3 (Windows)
+              Download Desktop V5.0.0 (Windows)
             </a>
           </div>
         </div>

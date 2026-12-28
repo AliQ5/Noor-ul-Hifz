@@ -4,6 +4,10 @@ export const LINKS = {
   website: 'https://noorulhifz.netlify.app/',
   email: 'mailto:aliaqureshi75@gmail.com',
   emailRaw: 'aliaqureshi75@gmail.com',
+  desktopV50Zip:
+    'https://github.com/AliQ5/Noor-ul-Hifz_App/releases/download/Version_5.0.0/Noor-ul-Hifz-Setup-5.0.0.zip',
+  desktopV50Exe:
+    'https://github.com/AliQ5/Noor-ul-Hifz_App/releases/download/Version_5.0.0/Noor-ul-Hifz-Setup-5.0.0.exe',
   desktopV43Zip:
     'https://github.com/AliQ5/Noor-ul-Hifz_App/releases/download/Version_4.3/Noor-ul-Hifz-Setup-4.3.zip',
   mobileLiteApk:
@@ -28,43 +32,44 @@ export interface DesktopTourTab {
 export const DESKTOP_TOUR_TABS: DesktopTourTab[] = [
   {
     id: 'dashboard',
-    label: 'Dashboard & Overview',
-    badge: 'V4.3 Final · React 19 SPA',
-    title: 'Dashboard & Quick Overview',
+    label: 'Dashboard & Quick Actions',
+    badge: 'V5.0.0 · Obsidian Studio',
+    title: 'Obsidian Bento Dashboard & Quick Dispatch',
     description:
-      "The centralized hub of Noor-ul-Hifz gives teachers and administrators an instant bird's-eye view of active batches, registered students, recorded sessions, and live header controls for language and theme.",
-    screens: [{ label: 'Dashboard Overview', img: '/assets/screenshots/v43-dashboard.png' }],
+      'Redesigned in V5.0.0 with a monochrome obsidian bento layout, quick workspace actions (Import Daily Report, Send Parent Messages, Message Templates, Parent Contacts), live WhatsApp connection indicator in the header, and SQLite WAL performance.',
+    screens: [{ label: 'V5.0.0 Dashboard', img: '/assets/screenshots/v50-dashboard.jpg' }],
     points: [
       {
-        title: 'Header Language & Theme Switcher',
+        title: 'Header Link WhatsApp & Language Switcher',
         detail:
-          'Instant access to English, Arabic (RTL), Urdu (RTL), Simplified Chinese, Light/Dark mode, and Help & Support.',
+          'Instant WhatsApp connection pill alongside live English, Arabic (RTL), Urdu (RTL), Simplified Chinese, Light/Dark mode, and Help & Support.',
       },
       {
-        title: 'KPI Metric Cards',
+        title: 'Quick Workspace Actions',
         detail:
-          'Live counters for Registered Students, Total Logged Entries, Distinct Dates, and Active Batches.',
+          'One-click shortcuts to Import Daily Report, Send Parent Messages, Message Templates, and Parent Contacts CSV/Excel.',
       },
       {
-        title: 'Recent Attendance Sessions Table',
+        title: 'KPI Metric Cards & Contact Coverage',
         detail:
-          'Real-time overview of recorded dates, students logged, absent counts, takheer, and recitation issues.',
+          'Live counters for Registered Students, WhatsApp Contact Coverage %, Total Logged Entries, Distinct Dates, and Active Message Templates.',
       },
       {
-        title: 'Offline SQLite Indicator',
-        detail: 'Live file size monitoring and database connectivity badge in the sidebar footer.',
+        title: 'Collapsible Iconsax Sidebar',
+        detail:
+          'Clean Workspace, Messaging (Daily Entry, Send Messages, Message Templates, WhatsApp Connect), and System navigation.',
       },
     ],
   },
   {
     id: 'batches',
     label: 'Batches, Matrix & Analytics',
-    badge: 'V4.3 Class Management',
+    badge: 'V5.0.0 Class Management',
     title: 'Batches, Copy Matrix & Analytics',
     description:
       'Manage study circles with custom student sequence ordering, timeframe filtration (All-Time, Today, Custom Range), one-click Excel Copy Matrix, and comparative batch leaderboards.',
     screens: [
-      { label: 'Rosters & Custom Order', img: '/assets/screenshots/v43-batches-roster.png' },
+      { label: 'V5.0.0 Rosters & Custom Order', img: '/assets/screenshots/v50-batches-roster.jpg' },
       { label: 'Excel Copy Matrix', img: '/assets/screenshots/v43-excel-matrix.png' },
       { label: 'Comparative Analytics', img: '/assets/screenshots/v43-batch-analytics.png' },
     ],
@@ -93,13 +98,13 @@ export const DESKTOP_TOUR_TABS: DesktopTourTab[] = [
   {
     id: 'reports',
     label: 'Reports, PDF & Collection',
-    badge: 'Performance & Exports',
+    badge: 'V5.0.0 Performance & Exports',
     title: 'Student Reports, PDFs & Category Collector',
     description:
       'Evaluate individual students with dynamic Excel charts and branded PDF transcripts, or collect entire rosters of students flagged for any issue across any timeframe.',
     screens: [
-      { label: 'Single Student Report', img: '/assets/screenshots/v43-student-report.png' },
-      { label: 'Category Collector (Multi-Student)', img: '/assets/screenshots/v43-category-collection.png' },
+      { label: 'V5.0.0 Student Report', img: '/assets/screenshots/v50-student-report.png' },
+      { label: 'V5.0.0 Category Collector', img: '/assets/screenshots/v50-category-collection.jpg' },
     ],
     points: [
       {
@@ -125,13 +130,21 @@ export const DESKTOP_TOUR_TABS: DesktopTourTab[] = [
   },
   {
     id: 'directory',
-    label: 'All Students & Bulk Import',
-    badge: 'Master Roster & Import',
-    title: 'All Students Directory & Bulk Import',
+    label: 'Students & Parent Contacts',
+    badge: 'Master Roster & Contacts',
+    title: 'All Students Directory & Parent Contacts',
     description:
-      'A centralized, high-contrast directory displaying every student in the local SQLite database with batch tags, running totals, one-click Excel export, and bulk roster importing.',
-    screens: [{ label: 'Students Directory', img: '/assets/screenshots/v43-students-directory.png' }],
+      'Centralized directory displaying every student with Father’s Name, WhatsApp Contact No, batch tags, running totals, bulk student import, and CSV/Excel parent contact import.',
+    screens: [
+      { label: 'V5.0.0 Students Directory', img: '/assets/screenshots/v50-students-directory.jpg' },
+      { label: 'Parent Contacts (CSV/Excel)', img: '/assets/screenshots/v50-parent-contacts.jpg' },
+    ],
     points: [
+      {
+        title: 'Parent Contacts Importer (.xlsx / .csv)',
+        detail:
+          'Download ready-made templates (ID, Name, Fathers name, Contact no) and upload contacts into SQLite with automatic country-code normalization.',
+      },
       {
         title: 'Bulk Import Students (.xlsx / .xlsm)',
         detail:
@@ -143,10 +156,6 @@ export const DESKTOP_TOUR_TABS: DesktopTourTab[] = [
           'Instantly inspect lifetime absence, takheer, sabaq, sabaqi, manzil, and leave counts per student.',
       },
       {
-        title: 'Search & Batch Filtering',
-        detail: 'Filter by batch or search by student name/ID with instant results.',
-      },
-      {
         title: 'Export Directory (.xlsx)',
         detail: 'Export the full student directory cleanly to Microsoft Excel anytime.',
       },
@@ -154,25 +163,26 @@ export const DESKTOP_TOUR_TABS: DesktopTourTab[] = [
   },
   {
     id: 'ingest',
-    label: 'Excel & Manual Entry',
-    badge: 'Flexible Logging',
-    title: 'Excel Import & Manual Recitation Entry',
+    label: 'Daily Entry & Save & Send',
+    badge: 'V5.0.0 WhatsApp Workflow',
+    title: 'Daily Entry, Excel Import & Save & Send',
     description:
-      'Log attendance and recitation marks effortlessly through automated daily Excel sheet ingestion or manual keyboard entry.',
+      'Log daily attendance manually or import teacher Excel workbooks, then choose Save Only or Save & Send Message to launch the automated WhatsApp dispatch queue.',
     screens: [
-      { label: 'Manual Student Entry', img: '/assets/screenshots/v43-manual-entry.png' },
+      { label: 'V5.0.0 Save & Send Entry', img: '/assets/screenshots/v50-manual-entry.png' },
       { label: 'Excel Sheet Drag & Drop', img: '/assets/screenshots/v43-excel-import.png' },
-      { label: 'Excel Column Config', img: '/assets/screenshots/v43-excel-config.png' },
+      { label: 'Excel Column Config', img: '/assets/screenshots/v50-excel-config.png' },
     ],
     points: [
+      {
+        title: 'Save Only vs. Save & Send Message',
+        detail:
+          'Save records silently to SQLite or immediately open the Send Messages queue with category-matched parent templates.',
+      },
       {
         title: 'Automated Sheet Parsing',
         detail:
           'Ingest teacher workbooks (.xlsx / .xlsm) with automatic ID/name mapping, live parse preview, and date override.',
-      },
-      {
-        title: 'Manual Recitation Logger',
-        detail: 'Instant student ID lookup, date picker, batch selector, and native Urdu condition checkboxes.',
       },
       {
         title: 'Clean Same-Day Upsert',
@@ -186,40 +196,39 @@ export const DESKTOP_TOUR_TABS: DesktopTourTab[] = [
   },
   {
     id: 'settings',
-    label: 'Languages, Guide Book & Settings',
-    badge: 'Languages, Guide Book & Themes',
-    title: 'Multi-Language, Guide Book & Personalization',
+    label: 'Settings, Guide Book & Categories',
+    badge: 'Languages, Branding & Categories',
+    title: 'Settings, Parent Contacts, Guide Book & Categories',
     description:
-      "Switch between 4 full UI languages (with automatic RTL/LTR layout), explore the searchable built-in Guide Book, and tailor Noor-ul-Hifz to your institute's visual identity.",
+      'Switch between 4 full UI languages (with automatic RTL/LTR layout), manage parent contacts, explore the searchable Guide Book, configure categories, and customize branding.',
     screens: [
-      { label: 'Languages & Appearance', img: '/assets/screenshots/v43-settings-lang.png' },
+      { label: 'Parent Contacts (V5.0)', img: '/assets/screenshots/v50-parent-contacts.jpg' },
+      { label: 'Categories Manager', img: '/assets/screenshots/v50-categories-manager.jpg' },
+      { label: 'Guide Book', img: '/assets/screenshots/v50-guide-book.jpg' },
+      { label: 'Brand & Identity', img: '/assets/screenshots/v50-brand-identity.jpg' },
+      { label: 'Excel Import Config', img: '/assets/screenshots/v50-excel-config.png' },
       { label: 'Arabic (RTL)', img: '/assets/screenshots/v43-settings-arabic-rtl.png' },
-      { label: 'Guide Book (V4.3)', img: '/assets/screenshots/v43-guide-book.png' },
       { label: 'Light Mode', img: '/assets/screenshots/v43-settings-light-cobalt.png' },
-      { label: 'Royal Blue', img: '/assets/screenshots/v43-settings-royalblue.png' },
-      { label: 'Amber', img: '/assets/screenshots/v43-settings-amber.png' },
-      { label: 'Brand & Logo', img: '/assets/screenshots/v43-brand-identity.png' },
-      { label: 'Categories', img: '/assets/screenshots/v43-categories-manager.png' },
-      { label: 'Diagnostics', img: '/assets/screenshots/v43-data-maintenance.png' },
     ],
     points: [
       {
         title: '4 Full UI Languages',
         detail:
-          'English (LTR), العربية Arabic (RTL), اردو Urdu (RTL), and 简体中文 Chinese Simplified (LTR) across all pages and Guide Book.',
+          'English (LTR), العربية Arabic (RTL), اردو Urdu (RTL), and 简体中文 Chinese Simplified (LTR) across all pages.',
       },
       {
-        title: 'Searchable Guide Book',
+        title: 'Categories Manager & Excel Row Ranges',
         detail:
-          'Step-by-step in-app handbook covering setup, bulk import mapping, custom batch sorting, Excel copy matrix, and PDFs.',
+          'Add custom monitored categories or toggle Active/Deactivate on Absent, Takheer, Sabaq, Sabaqi, Manzil, and Leave.',
       },
       {
-        title: 'Light/Dark Mode & 8 Islamic Accents',
-        detail: 'Royal Blue, Cobalt, Teal, Emerald, Purple, Rose, Amber, and Slate + custom Hex input.',
+        title: 'Searchable Guide Book & Branding',
+        detail:
+          'In-app step-by-step handbook plus custom institute name, logo upload (used in PDFs), and 8 Islamic accent palettes.',
       },
       {
-        title: 'Brand Identity & Backups',
-        detail: 'Custom institute name, logo upload (used in PDFs), category manager, and 1-click SQLite snapshot backups.',
+        title: '1-Click SQLite Snapshot Backups',
+        detail: 'Keep local backups safe and monitor offline database size directly in the sidebar.',
       },
     ],
   },
@@ -275,6 +284,23 @@ export const TEST_RELEASES: ReleaseCardItem[] = [
 ];
 
 export const PREVIOUS_RELEASES: ReleaseCardItem[] = [
+  {
+    version: 'Version 4.3',
+    badge: "Previous Production · Basa'ir Final",
+    tier: 'previous',
+    title: 'Noor-ul-Hifz V4.3',
+    summary:
+      "Previous Basa'ir Final production release combining custom date-range batch filtration & Excel copy-paste, searchable in-app Guide Book, and 4-language RTL/LTR UI.",
+    bullets: [
+      'Full Batch Roster & Comparative Analytics timeframe filtration + 1-click Excel Copy-Paste.',
+      'Searchable interactive User Guide Book built directly inside Settings.',
+      '4 full UI languages: English, Arabic (RTL), Urdu (RTL), and Simplified Chinese.',
+      'Dynamic OpenPyXL Excel charts, ReportLab PDFs, and Category Collector.',
+    ],
+    url: 'https://github.com/AliQ5/Noor-ul-Hifz_App/releases/download/Version_4.3/Noor-ul-Hifz-Setup-4.3.zip',
+    buttonLabel: 'Download V4.3 (ZIP)',
+    fileTag: 'Noor-ul-Hifz-Setup-4.3.zip',
+  },
   {
     version: 'Version 4.2.2',
     badge: "Previous Production · Basa'ir",
@@ -418,13 +444,21 @@ export const ARCHIVED_RELEASES: ReleaseCardItem[] = [
 
 export const EVOLUTION_ROWS = [
   {
+    version: 'V5.0.0',
+    series: 'Obsidian Studio',
+    arch: 'React 19 + Tailwind v4 + Headless Baileys WhatsApp Engine + SQLite WAL Pool',
+    capabilities:
+      'Automated headless WhatsApp parent dispatch via QR pairing, customizable category Message Templates with live variables, CSV/Excel Parent Contacts importer, Save Only vs. Save & Send workflow, monochrome obsidian bento UI, and instant splash loader.',
+    status: 'Official Product',
+    highlight: true,
+  },
+  {
     version: 'V4.3',
     series: "Basa'ir Final",
     arch: 'React 19 + Tailwind v4 + Multi-Lang i18n (RTL/LTR) + SQLite',
     capabilities:
       'Batch & Analytics custom date-range filtration + direct Excel copy-paste, searchable in-app Guide Book in Settings, full Multi-Language UI (English, Arabic, Urdu, Simplified Chinese), plus all V4.2.3–V4.2.4 tools.',
-    status: 'Official Product',
-    highlight: true,
+    status: 'Previous Production',
   },
   {
     version: 'V4.2.4',
